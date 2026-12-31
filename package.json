@@ -1,6 +1,6 @@
 {
   "name": "lockatus",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Lockatus — hub de identidad y SSO de la Suite Escriba. Login multiusuario con 2FA (TOTP), OIDC (Authorization Code + PKCE), roles por app y auditoría opcional. Self-hosted. Parte de la familia Escriba.",
   "type": "module",
   "license": "Apache-2.0",
@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "jose": "^5.9.6",
-    "nodemailer": "^9.0.1",
+    "nodemailer": "^10.1.7",
     "otplib": "^12.0.1",
     "pg": "^8.13.0",
     "qrcode": "^1.5.4"

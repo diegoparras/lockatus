@@ -5,6 +5,14 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y
 [Versionado Semantico](https://semver.org/lang/es/). Cada deploy sube la version y agrega su
 seccion aca: sin ella el CI no publica la imagen.
 
+## [0.2.1] - 2026-12-31
+
+### Seguridad
+- **Envio de correos** (`nodemailer` 9 a 10): cierra los avisos publicados, entre ellos uno por el que
+  una direccion armada a proposito podia desviar el correo a otro dominio. Los correos de alta y de
+  cambio de contraseña salen iguales que antes.
+- **Node 24.24.0** en la imagen: la version de seguridad del 9/12.
+
 ## [0.2.0] - 2026-11-27
 
 ### Nuevo
